@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "761069574419",
+    "project_id": "cntt2-23-lab7",
+    "storage_bucket": "cntt2-23-lab7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761069574419:android:dc120fd9688ae1a36d62e6",
+        "android_client_info": {
+          "package_name": "com.cntt2_23"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKxDoO6Miwn5GCABgzTa3YEVep-qNiyX4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761069574419:android:044d7843d4d938a36d62e6",
+        "android_client_info": {
+          "package_name": "com.example.lab7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKxDoO6Miwn5GCABgzTa3YEVep-qNiyX4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
